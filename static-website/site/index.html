@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logan's Cloud Journey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Logan's Cloud Journey</h1>
+    <p class="tagline">My first website, hosted on AWS.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About me</h2>
+      <!-- Edit this paragraph to say whatever you like. -->
+      <p>
+        I'm learning cloud and network engineering. This page is my first
+        hands-on project: a simple website stored in Amazon S3 and served
+        straight from the cloud.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>What I'm learning</h2>
+      <!-- Add a new <li> line for each thing you learn. -->
+      <ul>
+        <li>AWS basics: S3, regions, and the AWS console</li>
+        <li>How websites are served over the internet</li>
+        <li>Linux and the command line</li>
+        <li>Networking fundamentals</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>How this site works</h2>
+      <p>
+        These files live in an S3 bucket with static website hosting turned on.
+        When you open the page, your browser asks S3 for <code>index.html</code>
+        and <code>styles.css</code>, and S3 sends them back. No server to manage.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built while studying for my cloud degree.</p>
+  </footer>
+</body>
+</html>
